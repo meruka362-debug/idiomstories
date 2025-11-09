@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English Idioms Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🌟 English Idioms Explorer</h1>
+    <p>Discover the stories behind popular English phrases</p>
+  </header>
+
+  <section class="idiom-of-day">
+    <h2>🗓️ Idiom of the Day</h2>
+    <div id="daily-idiom"></div>
+  </section>
+
+  <section class="idioms-list">
+    <h2>💬 Popular Idioms</h2>
+    <div class="card">
+      <h3>Break a leg</h3>
+      <p>Means: Good luck! (Commonly used in theatre)</p>
+    </div>
+    <div class="card">
+      <h3>Piece of cake</h3>
+      <p>Means: Something very easy to do.</p>
+    </div>
+    <div class="card">
+      <h3>Spill the beans</h3>
+      <p>Means: Reveal a secret.</p>
+    </div>
+    <div class="card">
+      <h3>Hit the books</h3>
+      <p>Means: Start studying hard.</p>
+    </div>
+    <div class="card">
+      <h3>Under the weather</h3>
+      <p>Means: Feeling sick or unwell.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Created by Meruert Yunusova 🌸 | Powered by AI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

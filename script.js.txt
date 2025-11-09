@@ -1,0 +1,16 @@
+const idioms = [
+  { phrase: "Break a leg", meaning: "Good luck!" },
+  { phrase: "Piece of cake", meaning: "Something very easy to do." },
+  { phrase: "Spill the beans", meaning: "Reveal a secret." },
+  { phrase: "Hit the books", meaning: "Start studying hard." },
+  { phrase: "Under the weather", meaning: "Feeling sick or unwell." },
+  { phrase: "Let the cat out of the bag", meaning: "Accidentally reveal a secret." },
+  { phrase: "Once in a blue moon", meaning: "Something that happens very rarely." }
+];
+
+const dailyIdiom = idioms[Math.floor(Math.random() * idioms.length)];
+
+document.getElementById("daily-idiom").innerHTML = `
+  <h3>${dailyIdiom.phrase}</h3>
+  <p>${dailyIdiom.meaning}</p>
+`;
